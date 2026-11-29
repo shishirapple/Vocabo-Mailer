@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Vocabo Mailer",
+  "version": "1.0.0",
+  "description": "Design-perfect HTML emails and bulk campaigns from your own Gmail — templates, queue, status, bounces.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0zrruCx495FphCdaIIrOwBHKQew0ndj91aIuxwCMT2SvPTKAf0Vt/qL14tciZi2fcZ4UESZ564SMswoyVq3BTWbCyJU8MWF7bXThqtN6f2d1anXZTRrT1gkHOCrB2jjhd0z7pViUXDfJzAwCYzBGr+P8aHP2tNcbHObbuNRu2Rz3FrMhZ5V1LNBMpoL0jd91Hu69rIceCMm/tSct/sFurqRUGg7tZtMKkV50+XzCw3rIdb2VMOm3h0fnmjcaDonONgJcI7QYX4JSo6dRMumyHRllfK1q9VOA0LRUb39rdS+zeb7ILbV48q6K0nOyJmE8mGXBhsf1yPf0hBGk6Mf35QIDAQAB",
+  "permissions": ["identity", "storage", "unlimitedStorage", "alarms", "notifications"],
+  "host_permissions": ["https://gmail.googleapis.com/*", "https://oauth2.googleapis.com/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": {
+    "default_title": "Open Vocabo Mailer",
+    "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png" }
+  },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "oauth2": {
+    "client_id": "PASTE_YOUR_CLIENT_ID.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/gmail.send",
+      "https://www.googleapis.com/auth/gmail.compose",
+      "https://www.googleapis.com/auth/gmail.readonly"
+    ]
+  }
+}
